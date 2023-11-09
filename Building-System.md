@@ -64,16 +64,16 @@ Can generate electricity, if resources inside can burn.
 * UW lamps - for fearing special zombies
 * Weapon storage for NPC. Player can drop some weapons inside. NPC will take it from storage at mobolization moment.
 ## Оборонные крафты 
-* Turret
+* Turret:
 Turret crafting from resources + weapon that you give to it 
 Used by player or npc's
 Automatic, shooting automaticly, can do frendly fire
 * Dron station.
-* Traps
+* Traps:
 Onfloor traps
 Onwall traps
 Hanging traps
-* Логические элементы
+* Логические элементы:
 Binural mathematic logic
 Button
 Cable
