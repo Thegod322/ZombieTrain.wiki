@@ -1,3 +1,3 @@
-Train
-Character
-NPC
+#Train
+#Character
+#NPC
