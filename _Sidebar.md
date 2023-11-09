@@ -1,5 +1,5 @@
 * [Train](https://github.com/Thegod322/ZombieTrain/wiki/Train-system)
-* Character
+* [Character](https://github.com/Thegod322/ZombieTrain/wiki/Character-System)
 * NPC
 * Crafting
 * [Building](https://github.com/Thegod322/ZombieTrain/wiki/Building-System)
