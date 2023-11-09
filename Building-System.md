@@ -73,7 +73,7 @@ Automatic, shooting automaticly, can do frendly fire
 Onfloor traps
 Onwall traps
 Hanging traps
-* Логические элементы:
+* Logic elements:
 Binural mathematic logic
 Button
 Cable
