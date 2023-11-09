@@ -3,7 +3,7 @@
 * [NPC](https://github.com/Thegod322/ZombieTrain/wiki/NPC-System)
 * [Crafting](https://github.com/Thegod322/ZombieTrain/wiki/Crafting-System)
 * [Building](https://github.com/Thegod322/ZombieTrain/wiki/Building-System)
-* Stations
+* [Stations](https://github.com/Thegod322/ZombieTrain/wiki/Stations-system)
 * Economy
 * Lore
 * Reputation
