@@ -1,4 +1,4 @@
-* Train
+* [Train](https://github.com/Thegod322/ZombieTrain/wiki/Train-system)
 * Character
 * NPC
 * Crafting
