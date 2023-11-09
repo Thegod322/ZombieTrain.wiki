@@ -63,7 +63,7 @@ Can generate electricity, if resources inside can burn.
 * Machines charge station - charge machines and objects with recharging
 * UW lamps - for fearing special zombies
 * Weapon storage for NPC. Player can drop some weapons inside. NPC will take it from storage at mobolization moment.
-## Оборонные крафты 
+## Defending crafts 
 * Turret:
 Turret crafting from resources + weapon that you give to it 
 Used by player or npc's
