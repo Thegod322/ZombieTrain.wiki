@@ -5,7 +5,7 @@
 * [Building](https://github.com/Thegod322/ZombieTrain/wiki/Building-System)
 * [Stations](https://github.com/Thegod322/ZombieTrain/wiki/Stations-system)
 * [Economy](https://github.com/Thegod322/ZombieTrain/wiki/Economy-System)
-* Lore
+* [Lore](https://github.com/Thegod322/ZombieTrain/wiki/Lore)
 * Reputation
 * Adventure events
 * Level Design
