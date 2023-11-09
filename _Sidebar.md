@@ -2,7 +2,7 @@
 * Character
 * NPC
 * Crafting
-* Building
+* [Building](https://github.com/Thegod322/ZombieTrain/wiki/Building-System)
 * Stations
 * Economy
 * Fractions
