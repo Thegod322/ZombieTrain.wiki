@@ -66,14 +66,14 @@ Can generate electricity, if resources inside can burn.
 ## Оборонные крафты 
 * Turret
 Turret crafting from resources + weapon that you give to it 
-** Used by player or npc's
-** Automatic, shooting automaticly, can do frendly fire
+Used by player or npc's
+Automatic, shooting automaticly, can do frendly fire
 * Dron station.
 * Traps
-** Onfloor traps
-** Onwall traps
-** Hanging traps
+Onfloor traps
+Onwall traps
+Hanging traps
 * Логические элементы
-** binural mathematic logic
-** Button
-** Cable
+Binural mathematic logic
+Button
+Cable
