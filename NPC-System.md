@@ -1,2 +1,3 @@
 # NPC´s
 # Mood
+# Hunger
