@@ -7,5 +7,5 @@
 * [Economy](https://github.com/Thegod322/ZombieTrain/wiki/Economy-System)
 * [Lore](https://github.com/Thegod322/ZombieTrain/wiki/Lore)
 * [Reputation](https://github.com/Thegod322/ZombieTrain/wiki/Reputation-System)
-* Adventure events
+* [Adventure Events](https://github.com/Thegod322/ZombieTrain/wiki/Adventure-Events)
 * Level Design
