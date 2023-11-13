@@ -1,10 +1,10 @@
 # The train
 The train is the essential system of the game and also the main protagonist. All the game design decision needs to be based around the train adventure, management and interaction
 ## Controls & Interactive elements
-### Map
-### Horn
-### Controls
-### Binoculus
+* Map
+* Horn
+* Controls
+* Binoculus
 ### Oven
 ### Emergency stop
 ### Revive Machine
