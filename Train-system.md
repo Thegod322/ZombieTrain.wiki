@@ -17,7 +17,9 @@ Does have 3 levels and choses the direction where the train will rotate (Left,0,
   * Burns the resources that are inside it 
   * When the resource is inserted into the oven it disappears and gives + Fuel to the train
   * Train consumes fuel and powering up the generator and the Engine
-* 
+* Generator
+  *Generator consumes Fuel from the oven over time, depending on the total train consumption
+  *Converts fuel into electricity and powers up the train
 * Emergency stop
   * When pressed, train stops rapidly.
   * While emergency stop, the train recieves damage
