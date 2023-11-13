@@ -31,12 +31,43 @@ Does have 3 levels and choses the direction where the train will rotate (Left,0,
   * All the detected objects appear as dots on the screen
   * Consumes electricity
 * **Radio**
+  * Radio automatically catches nearly signas
+  * Signals
+    * Music Station
+    * Emergency message
+    * Encrypted message
 * **Snowpiercer** 
+  * Is used for clearing the path of the train, Each collision with objects deals damage to the Snowpiercer
+  * Can be upgraded
+  * Does have Hp
+    * if it breaks, changes it's model for destroyed one and all the front damage will be recieved by the motor 
+  * Can be rapaired 
 * **Canon**
+  * Can be possesed by the player
+  * Shoots big projectiles which deals damage in area 
+  * Can be used to clear the path 
+  * Can be Upgraded 
 * **Crane**
+  * Crane is based on the top of the train 
+  * Can be lost if the final wagon is destroyed 
+  * Can be possesed by the player 
+  * Controls 
+    * Grab / release
+    * Left / right 
+    * Up / Down 
+  * Crane Can move all over the train. The Train upside does have special platform for the crane movement
 * **Stairs**
-* **Fire extinctor**
+  * Can be used by player or NPC to climb to the roof of the train
+* **Fire extinctor place**
+  * Contains the fire extinctor 
+  * Is used for shuting down the Fire 
+  * Player can Take and return the extinctor 
+  * Extinctor recharges while train repair on the station 
+  * Each Wagon does have the extinctor place by default
 * **Electricity Shield**
+  * Can be broken 
+  * Can be repaired
+  * While broken, doesnt connect generator with the restant shield 
 
 ## Properties
 * Weight
