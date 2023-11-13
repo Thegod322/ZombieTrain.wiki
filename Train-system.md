@@ -17,6 +17,7 @@ Does have 3 levels and choses the direction where the train will rotate (Left,0,
   * Burns the resources that are inside it 
   * When the resource is inserted into the oven it disappears and gives + Fuel to the train
   * Train consumes fuel and powering up the generator and the Engine
+* **Engine**
 * **Generator**
   * Generator consumes Fuel from the oven over time, depending on the total train consumption
   * Converts fuel into electricity and powers up the train
@@ -40,7 +41,7 @@ Does have 3 levels and choses the direction where the train will rotate (Left,0,
   * Is used for clearing the path of the train, Each collision with objects deals damage to the Snowpiercer
   * Can be upgraded
   * Does have Hp
-    * if it breaks, changes it's model for destroyed one and all the front damage will be recieved by the motor 
+    * if it breaks, changes it's model for destroyed one and all the front damage will be recieved by the engine 
   * Can be rapaired 
 * **Canon**
   * Can be possesed by the player
