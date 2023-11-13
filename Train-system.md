@@ -18,6 +18,12 @@ Does have 3 levels and choses the direction where the train will rotate (Left,0,
   * When the resource is inserted into the oven it disappears and gives + Fuel to the train
   * Train consumes fuel and powering up the generator and the Engine
 * **Engine**
+  * Consumes the fuel and converts it into the Speed
+  * Fuel is consumed in proportion of stats and Chosen Speed level
+  * Stats 
+    * Max fuel consumption
+    * Max Speed
+    * Max Carring weight
 * **Generator**
   * Generator consumes Fuel from the oven over time, depending on the total train consumption
   * Converts fuel into electricity and powers up the train
