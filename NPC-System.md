@@ -1,6 +1,6 @@
 # NPC´s
-## Humans
-## Zombies
+### Humans
+### Zombies
 
 # Mood
 # Hunger
