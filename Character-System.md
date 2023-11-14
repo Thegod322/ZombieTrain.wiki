@@ -18,7 +18,7 @@
     * Tool
     * Another Character
     * Corpse
-* Cap
+* Hat
   * Change the appearence of the character
   * Gives a character unique buff or Abilyty Related to the cap type
 * Interactions
