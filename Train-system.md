@@ -148,6 +148,8 @@ Wagons are the parts of train which combined will make a train
 * If one of the electricity shield is broken, the electricity wont go further to next wagon
 
 
-
+# Brainsotmring 
+Write here your ideas about the train system
+* 
 
 
