@@ -45,6 +45,8 @@
   * Move Speed
   * HP
   * Acuracy 
+  * Throw Force
+  * Inventory slots
 * Skills
   * Athletics
   * Crafting
