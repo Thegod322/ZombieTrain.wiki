@@ -9,3 +9,4 @@
 * [Reputation](https://github.com/Thegod322/ZombieTrain/wiki/Reputation-System)
 * [Adventure Events](https://github.com/Thegod322/ZombieTrain/wiki/Adventure-Events)
 * [Level Design](https://github.com/Thegod322/ZombieTrain/wiki/Level-Design)
+* [Equipment](https://github.com/Thegod322/ZombieTrain/wiki/Equipment)
