@@ -14,6 +14,7 @@
 * Militars?
 * Type
 * Biome
+* Max live NPC cuantity
 ## Buildings
 * The wall
 * Gates
