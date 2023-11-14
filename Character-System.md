@@ -56,5 +56,5 @@
   * Weaponry 
 
 # Brainsotmring 
-Write here your ideas about the train system
+Write here your ideas about the Character system
 1. _Write here_
