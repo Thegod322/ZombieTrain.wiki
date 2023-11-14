@@ -78,11 +78,29 @@ Does have 3 levels and choses the direction where the train will rotate (Left,0,
   * While broken, doesnt connect generator with the restant shield 
 
 ## Properties
+* Engine 
+  * Types
+    * Tesla
+      * Consumes electricity 
+    * Steam
+      * Consumes Every type of fuel
+    * Fuel 
+      * Consumes Industial Fuel
+    * Atomic 
+      * Consumes Uranium piles as fuel
+* Fuel capacity 
+  * Depends on the level of the oven
 * Weight
   * Wieight is calculated from the Wagons
-  * Affects the train acceleration and Slowing. Bigger is the Weight of the train it will be more difficult to stop and start the train
+  * Affects the train acceleration and Slowing.
+  * Bigger is the Weight of the train it will be more difficult to stop and start the train
 * Hp system
+  * Train head follows the Hp logic of the wagons
 * Speed
+  * Max Speed 
+  * Current speed
+  * Movement Level
+  * Acceleration
 
 # Wagons
 Wagons are the parts of train which combined will make a train
@@ -90,10 +108,46 @@ Wagons are the parts of train which combined will make a train
 * Wagons does have standartiside area of A x B Cells
 * Players can place objects inside of the Wagons
 * Objects, Npc´s, Zombies and resources entering the Wagons, becomes train´s propiety.
+## Properties
 * HP
-  * 4 Stages (Hp bars) of the durability 
+  * 4 States (Hp bars) of the durability 
     * Normal
     * Damaged
     * Nearly Broken
     * Broken   
+  * Characters can repair the Wagon inside the stage it is. 
+  * If the wagon goes from normal to damaged State it can be repaired 100% only on the station.
+* Types
+  * HandMade
+  * Raider
+  * Union 
+  * Common 
+* Role
+  * Storage
+  * Kitchen
+  * Engineering
+  * Living 
+  * Entertaiment
+  * Shooring range
+  * Farm
+  * Animal Keep
+  * Armory
+  * Generator room
+  * Hospital 
+  * Empty
+* Weight 
+  * Each Wagon does have weight 
+  * The interior of the wagon doesnt have weight
+* Capacity
+  * Construction cells
+  * Living Space  
 # Electricity
+* The electricity can be obtained via the Generator
+* The interior building in the wagons can consume electricity 
+* Electricity is generated in the beggining of the train and is connected with other wagon through electricity shield 
+* If one of the electricity shield is broken, the electricity wont go further to next wagon
+
+
+
+
+
