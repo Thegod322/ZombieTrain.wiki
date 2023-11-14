@@ -79,10 +79,21 @@ Does have 3 levels and choses the direction where the train will rotate (Left,0,
 
 ## Properties
 * Weight
+  * Wieight is calculated from the Wagons
+  * Affects the train acceleration and Slowing. Bigger is the Weight of the train it will be more difficult to stop and start the train
 * Hp system
 * Speed
 
 # Wagons
 Wagons are the parts of train which combined will make a train
 * Wagos are made of modules placed on the grid  
+* Wagons does have standartiside area of A x B Cells
+* Players can place objects inside of the Wagons
+* Objects, Npc´s, Zombies and resources entering the Wagons, becomes train´s propiety.
+* HP
+  * 4 Stages (Hp bars) of the durability 
+    * Normal
+    * Damaged
+    * Nearly Broken
+    * Broken   
 # Electricity
