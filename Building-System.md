@@ -35,7 +35,7 @@ Interier raise NPC's mood.
 * Farms
 * Soil pots/garden bed/hydroponics/aeroponics
 * Yards for animals and zombies
-## Craft stations
+### Craft stations
 * Cooking pot(1,2,3,4,5 lvl)
 * Weapon crafting station(1,2,3,4,5 lvl)
 * Weapon modify station(1,2,3,4,5 lvl)
