@@ -4,6 +4,7 @@
 * Building rooms as vagon
 * Placing crafting stations, decorations, chests, defending systems, logic elements.
 
+
 ## Building interaction
 
 1. Player can build entities, when he have permission to build on station, by buying it or conquering station.
@@ -36,22 +37,23 @@ Interier raise NPC's mood.
 * Soil pots/garden bed/hydroponics/aeroponics
 * Yards for animals and zombies
 ### Craft stations
-* Cooking pot(1,2,3,4,5 lvl)
-* Weapon crafting station(1,2,3,4,5 lvl)
-* Weapon modify station(1,2,3,4,5 lvl)
+* Cooking pot
+* Weapon crafting station
+* Weapon modify station
 * Interier workbench
-* Material merging (1,2,3,4,5 lvl)
+* Material merging 
 * Tools workbench
 * Tailor's table
 * Research table
 * Stand for Assembling/modify/repearing robots/power armor
-
+### Craft station upgrades
+Craft stations does have 5 levels of upgrades, to increase the level of each station, player needs to build upgrades inside of the wagon where the crafting stations is based 
 
 ### Producing electricity
 Player can produce electricity by feeding generator or using dynamo machine by player/npc/zombie.
-1. Dynamo machine
+* Dynamo machine
 Big wheel. If someone inside, will produce a bit of energy.
-2. Fuel burning pot.
+* Fuel burning pot.
 Can generate electricity, if resources inside can burn.
 
 ### Tectical crafts
