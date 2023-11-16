@@ -46,14 +46,15 @@ Interier raise NPC's mood.
 * Research table
 * Stand for Assembling/modify/repearing robots/power armor
 
-## Producing electricity
+## Buildings
+### Producing electricity
 Player can produce electricity by feeding generator or using dynamo machine by player/npc/zombie.
 1. Dynamo machine
 Big wheel. If someone inside, will produce a bit of energy.
 2. Fuel burning pot.
 Can generate electricity, if resources inside can burn.
 
-## Tectical crafts
+### Tectical crafts
 ### Other trains functionality.
 * batteries keep you warm
 * Vaccume tubes
@@ -63,7 +64,7 @@ Can generate electricity, if resources inside can burn.
 * Machines charge station - charge machines and objects with recharging
 * UW lamps - for fearing special zombies
 * Weapon storage for NPC. Player can drop some weapons inside. NPC will take it from storage at mobolization moment.
-## Defending crafts 
+### Defending crafts 
 * Turret:
 Turret crafting from resources + weapon that you give to it 
 Used by player or npc's
