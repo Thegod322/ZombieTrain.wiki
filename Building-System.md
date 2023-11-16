@@ -13,8 +13,8 @@
 5. Player can open building menu and choose interier menu.
 6. In interier menu player can choose crafting stations, decorations, chests, defending systems, logic elements. And place it on grid inside building.
 
-## Interier and buildings insides
-Anything of this list can be crafted in crafting stations.
+## Buildings
+Anything of this list can be Builded inside of the train.
 Interier raise NPC's mood.
 ### Categories
 * Tables
@@ -46,7 +46,7 @@ Interier raise NPC's mood.
 * Research table
 * Stand for Assembling/modify/repearing robots/power armor
 
-## Buildings
+
 ### Producing electricity
 Player can produce electricity by feeding generator or using dynamo machine by player/npc/zombie.
 1. Dynamo machine
