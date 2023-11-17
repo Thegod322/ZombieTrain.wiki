@@ -12,5 +12,27 @@
 ## Biomes
 Different biomes change the normal pattern of actions for players to complete. Players will be inserted in new a bit uncomfortable enviroment with new rules to learn. 
 * Common
+  * Rules
+    * This is standart biome without extra rules to be applyed
+    * 
+  * Population
+    * In normal Biomes the most of the stations are independent.
+    * There few Raider stations and Few Union Stations
 * Winter
+  * Rules
+    * In winter Biome Characters suffer with the temperature.
+    * The Trees in here are much bigger, so they drop more resources. 
+    * The rail got frozen and the train need more time to drop the speed
+  * Population
+    * Most of the Stations are under the control of the union, There few independent ones and few Raider ones.
 * Sahara
+  * Rules
+    * In sahara there are no trees
+    * In Sahara pleyers Suffer from Extreme Heat and Extreme Cold at the night
+  * Population
+    * Most of the stations are under the control of Raiders, there few Union Stations, and few Independent ones. 
+* Dungeon
+  * Rules
+    * 111
+  * Population
+    * 1111
