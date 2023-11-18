@@ -5,13 +5,13 @@
   * Neutrals
 * Players does have their own fraction
 ## Reputation management
-* + Rep
+* Positive Rep
   * Make quests for different fractions
   * Make dontations
   * Resque fraction people in the events
   * Improve Fraction Stations
 
-* - Rep
+* Negative Rep
   * Commit crimes on the stations (Thieft / Masacre)
   * Kill People from Fractions
   * Conquer the Station
