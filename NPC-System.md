@@ -1,20 +1,24 @@
 # NPCs
-Inheritance from Character System: All NPCs will utilize the base functionalities of the Character system, ensuring consistency in basic actions like movement, interaction, and basic behaviors.
+* Inheritance from Character System: All NPCs will utilize the base functionalities of the Character system, ensuring consistency in basic actions like movement, interaction, and basic behaviors.
 
-Behavioral States: NPCs will have three primary states - Idle, Combat, and Productive. Each state dictates their actions and decision-making processes.
+Behavioral States
+NPCs will have 4 primary states, each state dictates their actions and decision-making processes.
+* Idle
+  * In this state, NPCs engage in various activities within their current environment (Train or Station). This includes interacting with built elements from the "Interior" category, such as sitting on chairs, using crafting stations, or engaging in leisure activities like playing billiards. The Idle behavior contributes to the liveliness of the game world.
+* Combat (This state has two sub-states)
+  * Defending
+    * NPCs maintain distance from enemies, focusing on survival and eliminating threats from a safe distance.
+  * Attacking
+    * NPCs aggressively engage enemies, prioritizing offensive actions over personal safety.
+* Panic
+* Productive. 
+  * NPCs in this state are tasked with specific objectives. For example, building a workbench which involves:
+    * Gathering resources.
+    * Transporting resources to the construction site.
+    * Repeating the resource transport until sufficient materials are gathered.
+    * Assembling the workbench.
 
-Idle State: In this state, NPCs engage in various activities within their current environment (Train or Station). This includes interacting with built elements from the "Interior" category, such as sitting on chairs, using crafting stations, or engaging in leisure activities like playing billiards. The Idle behavior contributes to the liveliness of the game world.
 
-Productive State: NPCs in this state are tasked with specific objectives. For example, building a workbench involves:
-
-Gathering resources.
-Transporting resources to the construction site.
-Repeating the resource transport until sufficient materials are gathered.
-Assembling the workbench.
-Combat State: This state has two sub-states:
-
-Defending: NPCs maintain distance from enemies, focusing on survival and eliminating threats from a safe distance.
-Attacking: NPCs aggressively engage enemies, prioritizing offensive actions over personal safety.
 ### Humans
 ### Zombies
 Attack Types:
