@@ -1,8 +1,8 @@
 # Character system
 
 * Movement
-  * Walking 
-  * Runing
+  * Runing 
+  * Dash
   * Grab and climb
   * Fall
 * Inventory
