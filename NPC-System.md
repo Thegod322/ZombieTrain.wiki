@@ -1,7 +1,7 @@
 # NPCs
-* Inheritance from Character System: All NPCs will utilize the base functionalities of the Character system, ensuring consistency in basic actions like movement, interaction, and basic behaviors.
+Inheritance from Character System: All NPCs will utilize the base functionalities of the Character system, ensuring consistency in basic actions like movement, interaction, and basic behaviors.
 
-Behavioral States
+### Behavioral States
 NPCs will have 4 primary states, each state dictates their actions and decision-making processes.
 * Idle
   * In this state, NPCs engage in various activities within their current environment (Train or Station). This includes interacting with built elements from the "Interior" category, such as sitting on chairs, using crafting stations, or engaging in leisure activities like playing billiards. The Idle behavior contributes to the liveliness of the game world.
@@ -17,40 +17,39 @@ NPCs will have 4 primary states, each state dictates their actions and decision-
     * Transporting resources to the construction site.
     * Repeating the resource transport until sufficient materials are gathered.
     * Assembling the workbench.
+### Mood
+### Hunger
 
+## Humans
+## Zombies
+### Attack Types
 
-### Humans
-### Zombies
-Attack Types:
+* Normal Attack: Causes HP damage and has a knockback effect on the character.
+* Grab: Restricts character movement and actions. A maximum of four zombies can grab a character simultaneously, with each additional zombie reducing the character's movement speed.
+### Zombie Types
 
-Normal Attack: Causes HP damage and has a knockback effect on the character.
-Grab: Restricts character movement and actions. A maximum of four zombies can grab a character simultaneously, with each additional zombie reducing the character's movement speed.
-Zombie Types:
+* Common Zombie:
 
-Common Zombie:
+  * Characteristics: Slow, traditional zombie appearance.
+  * Behavior: Prefers normal attacks.
+  * Role: Standard enemy that presents a basic level of threat.
+* Fast Zombie:
 
-Characteristics: Slow, traditional zombie appearance.
-Behavior: Prefers normal attacks.
-Role: Standard enemy that presents a basic level of threat.
-Fast Zombie:
+  * Characteristics: Faster than a character, less durable.
+  * Behavior: Favors grab attacks.
+  * Role: High-speed threat that requires quick player reactions.
+* Fat Zombie:
 
-Characteristics: Faster than a character, less durable.
-Behavior: Favors grab attacks.
-Role: High-speed threat that requires quick player reactions.
-Fat Zombie:
+  * Characteristics: Larger size, moves at the speed of a common zombie.
+  * Special Attack: Rolling attack that damages everything in its path, followed by a brief stun period.
+  * Role: A heavy, area-of-effect enemy that can disrupt player positioning.
+* Spider Zombie:
 
-Characteristics: Larger size, moves at the speed of a common zombie.
-Special Attack: Rolling attack that damages everything in its path, followed by a brief stun period.
-Role: A heavy, area-of-effect enemy that can disrupt player positioning.
-Spider Zombie:
+  * Characteristics: Spider-like agility, can jump long distances.
+  * Special Attack: Landing on a character inverts their controls and initiates a grab.
+  * Role: Disorienting and trapping players, creating chaotic combat scenarios.
+* Night Zombie:
 
-Characteristics: Spider-like agility, can jump long distances.
-Special Attack: Landing on a character inverts their controls and initiates a grab.
-Role: Disorienting and trapping players, creating chaotic combat scenarios.
-Night Zombie:
-
-Characteristics: Only appears at night, faster and stronger, with a jumping ability.
-Special Traits: Stuns players on landing, vulnerable to UV light which also causes damage.
-Role: Night-specific enemy increasing the difficulty and introducing new combat dynamics.
-# Mood
-# Hunger
+  * Characteristics: Only appears at night, faster and stronger, with a jumping ability.
+  * Special Traits: Stuns players on landing, vulnerable to UV light which also causes damage.
+  * Role: Night-specific enemy increasing the difficulty and introducing new combat dynamics.
