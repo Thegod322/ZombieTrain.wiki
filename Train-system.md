@@ -101,6 +101,7 @@ Does have 3 levels and choses the direction where the train will rotate (Left,0,
   * Current speed
   * Movement Level
   * Acceleration
+  * Fuel Consumption rate
 
 # Wagons
 Wagons are the parts of train which combined will make a train
