@@ -29,6 +29,8 @@ NPCs will have 4 primary states, each state dictates their actions and decision-
     * DeBuffs /Move speed/Increase Hp
   * -2 Very low
     * Debuffs /Move speed/Building speed/ Accuracy / Reduce Hp
+* If mood is very low NPC´s can start rebelion
+  * Some Npc's will become enemies and will start destroying the train and killing other npc's or characters
 ### Hunger
 * each Npc´s consume food each day
 * If there is no food, Mood will decrease
