@@ -18,8 +18,21 @@ NPCs will have 4 primary states, each state dictates their actions and decision-
     * Repeating the resource transport until sufficient materials are gathered.
     * Assembling the workbench.
 ### Mood
+* Mood gives passive Buffs/debuffs
+* Mood have 5 levels 
+  * +2 Very High
+    * Buffs /Move speed/Building speed/ Accuracy / Increase Hp
+  * +1 High
+    * Buffs /Move speed/ Increase Hp
+  * 0 Neutral
+  * -1 Low
+    * DeBuffs /Move speed/Increase Hp
+  * -2 Very low
+    * Debuffs /Move speed/Building speed/ Accuracy / Reduce Hp
 ### Hunger
-
+* each Npc´s consume food each day
+* If there is no food, Mood will decrease
+* When NPC´s Are mobilized they consume x3 of food
 ## Humans
 ## Zombies
 ### Attack Types
@@ -28,27 +41,27 @@ NPCs will have 4 primary states, each state dictates their actions and decision-
 * Grab: Restricts character movement and actions. A maximum of four zombies can grab a character simultaneously, with each additional zombie reducing the character's movement speed.
 ### Zombie Types
 
-* Common Zombie:
+* **Common Zombie**:
 
   * Characteristics: Slow, traditional zombie appearance.
   * Behavior: Prefers normal attacks.
   * Role: Standard enemy that presents a basic level of threat.
-* Fast Zombie:
+* **Fast Zombie**:
 
   * Characteristics: Faster than a character, less durable.
   * Behavior: Favors grab attacks.
   * Role: High-speed threat that requires quick player reactions.
-* Fat Zombie:
+* **Fat Zombie**:
 
   * Characteristics: Larger size, moves at the speed of a common zombie.
   * Special Attack: Rolling attack that damages everything in its path, followed by a brief stun period.
   * Role: A heavy, area-of-effect enemy that can disrupt player positioning.
-* Spider Zombie:
+* **Spider Zombie**:
 
   * Characteristics: Spider-like agility, can jump long distances.
   * Special Attack: Landing on a character inverts their controls and initiates a grab.
   * Role: Disorienting and trapping players, creating chaotic combat scenarios.
-* Night Zombie:
+* **Night Zombie**:
 
   * Characteristics: Only appears at night, faster and stronger, with a jumping ability.
   * Special Traits: Stuns players on landing, vulnerable to UV light which also causes damage.
