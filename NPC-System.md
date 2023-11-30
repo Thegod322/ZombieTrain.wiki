@@ -36,6 +36,9 @@ NPCs will have 4 primary states, each state dictates their actions and decision-
 * If there is no food, Mood will decrease
 * When NPC´s Are mobilized they consume x3 of food
 ## Humans
+* NPC´s can grab tools or weapons and use them
+* NPC's can throw items they pick up (Characters included)
+
 ## Zombies
 ### Attack Types
 
