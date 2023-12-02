@@ -77,3 +77,8 @@ The Adventure events are the 2nd core of the game.
   * Union Spy
   * Union Search and Capture
   * more....
+
+
+# Brainsotmring 
+Write here your ideas about the Event System
+1. _Write here_
