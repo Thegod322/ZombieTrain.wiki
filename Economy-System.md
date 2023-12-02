@@ -33,6 +33,10 @@ Different biomes change the normal pattern of actions for players to complete. P
     * Most of the stations are under the control of Raiders, there few Union Stations, and few Independent ones. 
 * Dungeon
   * Rules
-    * 111
+    * _To be defined_
   * Population
-    * 1111
+    * _To be defined_
+
+# Brainsotmring 
+Write here your ideas about the Economy System
+1. _Write here_
