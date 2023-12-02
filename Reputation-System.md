@@ -24,3 +24,4 @@ Players can gain different reputation levels and recieve benefits or penalties f
   * Neutral
   * Suspicious person
   * Enemy
+
