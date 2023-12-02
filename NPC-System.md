@@ -71,3 +71,7 @@ NPCs will have 4 primary states, each state dictates their actions and decision-
   * Characteristics: Only appears at night, faster and stronger, with a jumping ability.
   * Special Traits: Stuns players on landing, vulnerable to UV light which also causes damage.
   * Role: Night-specific enemy increasing the difficulty and introducing new combat dynamics.
+
+# Brainsotmring 
+Write here your ideas about the NPC's System
+1. _Write here_
