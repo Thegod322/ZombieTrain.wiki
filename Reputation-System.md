@@ -25,3 +25,6 @@ Players can gain different reputation levels and recieve benefits or penalties f
   * Suspicious person
   * Enemy
 
+# Brainsotmring 
+Write here your ideas about the Reputation System
+1. _Write here_
