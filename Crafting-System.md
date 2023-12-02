@@ -9,3 +9,7 @@
 ## Hats Crafting
 ## Reosurce Crafting 
 ## Drone Crafting
+
+# Brainsotmring 
+Write here your ideas about the Crafting System
+1. _Write here_
