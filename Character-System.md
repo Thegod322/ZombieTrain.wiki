@@ -1,7 +1,7 @@
 # Character system
 
 * Movement
-  * Runing 
+  * Running 
   * Dash
   * Grab and climb
   * Fall
