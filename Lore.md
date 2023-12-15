@@ -4,7 +4,7 @@
 
 # Brainsotmring 
 Write here your ideas about the Lore
-1. _Write here_
+ _Write here_
 
 1. Unión (Autócratas Capitalistas):
 Ideología:
