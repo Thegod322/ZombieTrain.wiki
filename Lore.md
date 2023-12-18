@@ -53,12 +53,15 @@ Caos y Desesperación: Su presencia es un constante recordatorio de la fragilida
 
 Situación Político-Económica:
 En las Sombras: Operan en áreas peligrosas y desoladas, evitando la detección. La falta de una estructura política formal los hace impredecibles y difíciles de contrarrestar.
-
-
-
-
-
-
+-
+-
+-
+-
+-
+-
+-
+-
+-
 Introducción del Jugador a Apocalypse Express: "El Encuentro Inesperado"
 
 Escena Inicial: Huida de los Zombies
