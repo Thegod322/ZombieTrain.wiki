@@ -8,7 +8,7 @@ The train is the essential system of the game and also the main protagonist. All
   * Makes Sound and attrackts nearby zombies
 * **Controls**
   * Speed lever
-Does have 5 levels (-2,-1,0,1,2)
+Does have 4 speed levels (-1,0,1,2)
   * Direction lever 
 Does have 3 levels and choses the direction where the train will rotate (Left,0,Right)
 * **Binoculus**
