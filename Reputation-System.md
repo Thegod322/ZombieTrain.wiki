@@ -3,17 +3,17 @@
   * Union
   * Raiders
   * Neutrals
-* Players does have their own fraction
+* Players does have their own faction
 ## Reputation management
 * Positive Rep
-  * Make quests for different fractions
+  * Make quests for different factions
   * Make dontations
-  * Resque fraction people in the events
-  * Improve Fraction Stations
+  * Resque faction people in the events
+  * Improve Faction Stations
 
 * Negative Rep
   * Commit crimes on the stations (Thieft / Masacre)
-  * Kill People from Fractions
+  * Kill People from Factions
   * Conquer the Station
   * 
 ## Reputation levels
